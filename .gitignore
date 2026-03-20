@@ -1,0 +1,10 @@
+node_modules/
+.env
+dist/
+build/
+coverage/
+cache/
+out/
+broadcast/
+.env.local
+.env.*.local
