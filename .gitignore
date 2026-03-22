@@ -8,3 +8,13 @@ out/
 broadcast/
 .env.local
 .env.*.local
+
+# Documentation and internal notes
+COMPLETION_SUMMARY.md
+DEPLOYMENT_GUIDE.md
+PROJECT_WALKTHROUGH.md
+docs.md
+lido.skill.md
+mellow-docs.md
+prompt_upd.md
+prompt.md

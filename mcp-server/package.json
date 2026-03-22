@@ -1,0 +1,25 @@
+{
+  "name": "yield-treasury-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for YieldTreasury contract interaction",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test:mcp": "node scripts/automated-mcp-test.mjs",
+    "test:execution": "node scripts/execution-smoke-test.mjs",
+    "monitor:once": "node scripts/vault-monitor-agent.mjs --once",
+    "monitor:watch": "node scripts/vault-monitor-agent.mjs --watch"
+  },
+  "dependencies": {
+    "viem": "^2.0.0",
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
